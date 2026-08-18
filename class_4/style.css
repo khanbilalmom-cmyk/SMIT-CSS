@@ -1,0 +1,24 @@
+.contianer{
+    /* background-color: rgba(135, 47, 47, 0.1) */
+        width: 20000px;
+        height: 1500px;
+    /* color: rgb(45, 226, 99); */
+    /* opacity: 0.1; */
+     background-image: url("../class_4/profile.png"); 
+     background-repeat: no-repeat; 
+    /* background-attachment: fixed; */
+    /* background-size: cover; */
+    /* background-size: contain; */
+    /* background-size: auto; */
+    border: 1px solid black;
+    /* background-position: center center; */
+    /* background-position: top left; */
+    /* background-position: top right; */
+    /* background-position: bottom right; */
+    background-position: bottom left;
+    /* background-position: 40% 10%; */
+    /* background: red no-repeat fixed 40% 10% url(../class_4/profile.png); */
+    .text-contianer{
+        background-color: rgba(238, 247, 247, 0);    }
+
+}

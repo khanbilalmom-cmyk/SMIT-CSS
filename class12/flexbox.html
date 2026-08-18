@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexbox</title>
+    <style>
+        /* displayflex use in parent elemnet  */
+        /* flex direction row(default)|row-reverse|colume|colume-reverse */
+        .contianer{
+         border: 1px solid;
+         width: 80vw;
+         height: 70vh;
+         display: flex;
+         gap: 20px;
+         /* justify-content: space-between; */
+         /* flex-wrap: wrap; */
+         /* flex-wrap: nowrap; default */
+        
+         /* align-content: center; */
+         /* align-content: start; */
+
+        /* justify-content: use horizentenal flex-dirction in row */
+        /* justify-content: start; */
+        /* justify-content: end; */
+        /* justify-content: center; */
+        /* justify-content: space-between; */
+        /* justify-content: space-around; */
+        /* justify-content: space-evenly; */
+
+        /* align-items: use vertical flex-direction is colume; */
+         /* align-items: start; */
+        /* align-items: end; */
+        /* align-items: center; */
+         
+         /* flex-direction: row:work with x-axis */
+         /* flex-direction: row; */
+         /* flex-direction: column;S */
+         /* flex-direction: row-reverse; */
+         /* flex-direction: column-reverse; */
+
+
+         
+        /* justify-content: use vertical flex-dirction in colume*/
+        /* justify-content: start; */
+        /* justify-content: end; */
+        /* justify-content: center; */
+        /* justify-content: space-between; */
+        /* justify-content: space-around; */
+        /* justify-content: space-evenly; */
+
+        /* align-items: use horizentalnflex-direction is colume; */
+         /* align-items: start; */
+        /* align-items: end; */
+        /* align-items: center; */
+         
+         /* flex-direction: colume :work with y-axis */
+         /* flex-direction: row; */
+         /* flex-direction: column;S */
+         /* flex-direction: row-reverse; */
+         /* flex-direction: column-reverse; */
+
+        }
+        .child{
+            width: 100px;
+            height: 100px;
+            border: 1px solid;
+        
+        }
+        .child_3{
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="contianer">
+        <div class=" child child_1">1</div>
+        <div class=" child child_2">2</div>
+        <div class=" child child_3">3</div>
+        <div class=" child child_4">4</div>
+    </div>
+</body>
+</html>

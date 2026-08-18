@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css rules</title>
+    <style>
+        /* last rule  */
+        /* h1{
+            color: red;
+        }
+        h1{
+            color: blue;
+        }
+        h1{
+            color: yellow;
+        } */
+         /* specificity rules  */
+         /* h1{
+            color: gray !important;
+         } */
+         /* #title{
+            color: green;
+         } */
+         .heading{
+            color: bisque;
+         }
+        .parent{
+            color: red;
+            font-size: 20px;
+        border: 1px solid red;
+        }
+        p{
+            color: blue;
+            border: inherit;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="heading" id="title">CSS Rules</h1>
+    <div class="parent"> 
+    <p>Lorem ipsum dolor sit amet consectetur.</p>
+    <div class="">Lorem, ipsum.</div>
+    </div>
+</body>
+</html>

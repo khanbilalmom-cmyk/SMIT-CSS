@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>link in css</title>
+    <style>
+      /* link:it has three state  */
+      /* link, visited active  */
+      /* dafult link colore blue  */
+      /* dafult visited color: purple  */
+      /* dafult active color: red  */
+      .google:link {
+        color: red;
+        text-decoration: none;
+        border: 1px solid;
+        padding: 3px;
+        box-shadow: 1px 1px 1px;
+      }
+      .facebook:active {
+        color: red;
+        text-decoration: none;
+      }
+      .youtube:link {
+        color: rgb(225, 226, 225);
+      }
+      .youtube:active {
+        color: blue;
+      }
+
+      .youtube:visited {
+        /* color:aqua; */
+        box-shadow: 1px 1px 1px;
+        border-radius: 10px;
+      }
+      .google:hover {
+        /* text-shadow: 5px 5px 5px; */
+        /* text-decoration: underline; */
+        box-shadow: none;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="https://www.google.com/" target="_blank" class="google">google</a>
+    <a href="https://www.facebook.com/" target="_blank" class="facebook"
+      >facebook</a
+    >
+    <a href="https://www.youtube.com/" target="_blank" class="youtube"
+      >youtube</a
+    >
+  </body>
+</html>

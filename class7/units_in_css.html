@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>unit in css</title>
+    <style>
+        /* unit in css */
+        /* two type of css  */
+        /* abosloute: px, cmetc (independdant,fixed) */
+        /* relative:rem,em,%.viewport,vw,vh,(dependent) */
+
+        /* rem:root element (work with root element (html)) */
+        /* 1rem:16px (:default) */
+        /* em:element(work with parent) */
+        .container{
+            border: 1px solid black;
+            /* height: 400px; */
+            height: 50vh;
+            /* Fixed width */
+            /* width: 500px; */
+            /* relative units */
+            /* width: 30%; */
+            /* width: 30vw; */
+            /* font: size 22px; */
+
+        }
+        html{
+            font-size: 20px;
+        }
+        .para{
+            /* font-size: 1.5rem; */
+            /* font-size: 2rem; */
+            /* font-size: 1.5em; */
+            font-size: 0.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p class="para">Lorem ipsum, dolor sit amet consectetur adipisicing.</p>
+    </div>
+</body>
+</html>

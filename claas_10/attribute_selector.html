@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>attribute</title>
+    
+    <style>
+        div[id]{
+            color: red;
+        }
+        div[style]{
+            color: blue;
+        }
+        /* space  */
+         div[clas~="para"]{
+            border: 5px solid;
+        }
+        /* prefix  */
+        div[class^="h"]{
+            border: 1px solid;
+        }
+        /* suffix */
+        div[class$="2"]{
+            border: 7px solid black;
+        }
+        /* substring */
+        div[class*="desc"]{
+            border: 6px solid black;
+            color: green;
+        }
+        /* equality */
+        input[type="text"]{
+            border: 5px solid black;
+        }
+    </style>
+</head>
+<body>
+    <input type="text">
+    <input type="text">
+    <input type="text">
+    <input type="submit">
+    <input type="email">
+    <input type="password">
+    <div class="paral">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta sint, enim esse labore reprehenderit unde culpa explicabo adipisci eaque maxime et? Ex molestias et, laudantium ea voluptatum qui tenetur alias. Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt nemo modi quae esse perferendis, deleniti laboriosam. Nihil beatae, impedit, delectus fuga saepe quo nemo autem dolores tempora, consequuntur consectetur cumque!
+    </div>
+     <div id=""  class="para dec detail">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta sint, enim esse labore reprehenderit unde culpa explicabo adipisci eaque maxime et? Ex molestias et, laudantium ea voluptatum qui tenetur alias. Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt nemo modi quae esse perferendis, deleniti laboriosam. Nihil beatae, impedit, delectus fuga saepe quo nemo autem dolores tempora, consequuntur consectetur cumque!
+    </div> 
+<div class="hello para2" style="">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta sint, enim esse labore reprehenderit unde culpa explicabo adipisci eaque maxime et? Ex molestias et, laudantium ea voluptatum qui tenetur alias. Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt nemo modi quae esse perferendis, deleniti laboriosam. Nihil beatae, impedit, delectus fuga saepe quo nemo autem dolores tempora, consequuntur consectetur cumque!
+    </div>
+</body>
+</html>

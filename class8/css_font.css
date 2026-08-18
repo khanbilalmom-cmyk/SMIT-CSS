@@ -1,0 +1,18 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Playwrite+ID:wght@100..400&display=swap'); 
+
+.para{ */
+    font-size: 20px;
+    color: blueviolet;
+    /* font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
+    /* font-family:Poppins; */
+    /* font-family: Roboto; */
+    /* font-family: "playwrite GB J"; */
+    font-style: italic; 
+    font-weight: 400; 
+  font-family: "Playwrite ID", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  /* font-style: normal;
+
+}

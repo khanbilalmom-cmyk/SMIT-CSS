@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     .container{
+        width: 100px;
+        height: 100px;
+        border: 1px solid;
+        /* animation-name: identifier; */
+        animation-name: khan;
+        animation-duration: 4s;
+        /* animation-iteration-count: initial; */
+        /* animation-delay: 2s; */
+
+     }
+     .container:hover{
+        animation-play-state: paused;
+     }
+     @keyframes khan {
+      0%{
+        transform: translate(0px);
+      }  
+      5%{
+        background-color: blue;
+      }
+      10%{
+        background-color: red;
+      }
+      50%{
+        border-radius: 50%;
+      }
+      100%{
+        transform: translatex(500px);
+        background-color: blueviolet;
+      }
+     }
+     /* @keyframes khan {
+        from{
+          transform: translate(0px);
+        }
+        to{
+          transform: translate(500px);
+          border-radius: 50%;
+        }
+     } */
+      .loading{
+        width: 50px;
+        height: 50px;
+        border-top:2px solid blue;
+        /* background-color: blueviolet; */
+        margin: auto;
+        border-radius: 50%;
+        animation-name: khan;
+        animation-duration: 4s;
+        /* animation-iteration-count: infinite; */
+        /* animation-duration: reverse; */
+        /* animation-direction: alternate; */
+        /* animation-direction: alternate-reverse; */
+        /* animation-fill-mode: both; */
+        animation-timing-function: linear;
+        box-shadow: 2px 2px 5px blue;
+      }
+      @keyframes khan {
+        from{
+            transform: rotate();
+        }
+        to{
+            transform: rotate(360deg);
+        }
+      }
+    </style>
+</head>
+<body>
+    <div class="container"></div>
+    <div class="loading"></div>
+</body>
+</html>
